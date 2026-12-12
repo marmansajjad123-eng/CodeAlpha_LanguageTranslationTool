@@ -1,5 +1,9 @@
 # CodeAlpha Language Translation Tool
 
+🚀 **Live Demo:** [Click Here to Use the App](https://codealphalanguagetranslationtool-zhiqe4aimml8ubq7ruhfs8.streamlit.app/)
+
+A Python-based Language Translation Tool built with Streamlit.
+
 ## Project Overview
 The Language Translation Tool is a Python-based application developed as part of the CodeAlpha Artificial Intelligence Internship.
 
